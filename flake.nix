@@ -11,16 +11,16 @@
       
       forAllSystems = nixpkgs.lib.genAttrs supportedSystems;
       
-      version = "3.35.11";
+      version = "3.36.4";
       
       sources = {
         x86_64-linux = {
-          url = "https://downloads.cursor.com/production/5f33098fd15d430a926ed47b4670d4ee2d1ee805/linux/x64/Cursor-3.35.11-x86_64.AppImage";
-          sha256 = "1sq742kqb6dsx59zncyyr4ymwqhdgkdvpnpfrrvjrfqh2bcfgafc";
+          url = "https://downloads.cursor.com/production/5bc9968f8fd296fb222e9752a5194c9ae05aa76c/linux/x64/Cursor-3.36.4-x86_64.AppImage";
+          sha256 = "1n6rb916l4x9y8l4hv4vmmhpq8wvfc5kwfwdyiigscchqqm1plyd";
         };
         aarch64-linux = {
-          url = "https://downloads.cursor.com/production/5f33098fd15d430a926ed47b4670d4ee2d1ee805/linux/arm64/Cursor-3.35.11-aarch64.AppImage";
-          sha256 = "1y6ij8z79qcnqw3ix5ik0a7hkfqnmwya7mhhrqb2zh7pklf9iawf";
+          url = "https://downloads.cursor.com/production/5bc9968f8fd296fb222e9752a5194c9ae05aa76c/linux/arm64/Cursor-3.36.4-aarch64.AppImage";
+          sha256 = "0hmfzqwvm139vwp7w2qamhk770fq2a5iawlvz7mrv326rd57b89y";
         };
       };
 
