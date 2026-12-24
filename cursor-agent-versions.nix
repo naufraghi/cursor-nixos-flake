@@ -1,13 +1,13 @@
 {
-  labVersion = "2026.12.15-99da7c2";
+  labVersion = "2026.12.23-045d656";
   sources = {
     x86_64-linux = {
-      url = "https://downloads.cursor.com/lab/2026.12.15-99da7c2/linux/x64/agent-cli-package.tar.gz";
-      sha256 = "0hv3qk8wwn0kd5bvblyjnjhshjkk5cpzgydcf69bs84fx067frxg";
+      url = "https://downloads.cursor.com/lab/2026.12.23-045d656/linux/x64/agent-cli-package.tar.gz";
+      sha256 = "152hcfsvpqrlkhjri13xbfh7w67avbgsvjphr1g9463x21107qx3";
     };
     aarch64-linux = {
-      url = "https://downloads.cursor.com/lab/2026.12.15-99da7c2/linux/arm64/agent-cli-package.tar.gz";
-      sha256 = "0g3wyf5vzw4p8m1jj66cdq6f9516kwrc4ji5w9c3z6r6y7n4c04s";
+      url = "https://downloads.cursor.com/lab/2026.12.23-045d656/linux/arm64/agent-cli-package.tar.gz";
+      sha256 = "0k80maxfq1bj4wwxxwp8hxrwjmyjbdm8fmji6d57ad3z7iikch4y";
     };
   };
 }
